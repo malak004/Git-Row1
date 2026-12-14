@@ -12,6 +12,8 @@ The `index.html` file contains an unordered list (`<ul>`) tracking team members 
   * `From Mohamady Branch`
   * `From Ahmed Elsayed`
   * `From Malak`
+  * `From Areej`
+  * `From Mohamed Essam`
 
 ## 🚀 Getting Started
 
